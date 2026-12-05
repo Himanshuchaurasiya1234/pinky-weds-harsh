@@ -110,6 +110,8 @@ section{padding:clamp(40px,7vw,72px) 0;text-align:center;position:relative}
 /* venue */
 .venue{background:var(--paper);border-radius:20px;padding:34px 20px 26px;box-shadow:inset 0 0 0 2px var(--gold),inset 0 0 0 8px var(--paper),inset 0 0 0 9px var(--gold2)}
 .venue .vn{font-size:clamp(52px,14vw,72px);color:var(--mar);margin:8px 0 4px}
+.venue-address{max-width:30rem;margin:10px auto 18px;font-size:18px;line-height:1.5;color:var(--mar)}
+.venue-qr{max-width:320px;margin:22px auto 0}.venue-qr a{display:block;border-radius:14px}.venue-qr a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.venue-qr img{display:block;width:100%;height:auto;border-radius:14px}.venue-qr figcaption{margin-top:10px;font-size:16px;color:var(--mar)}
 .diyas{display:block;width:240px;height:70px;margin:16px auto 0}
 .btn{display:inline-flex;align-items:center;gap:8px;margin-top:18px;min-height:48px;padding:10px 22px;border-radius:999px;background:var(--mar);color:#FFF1D2;text-decoration:none;font-weight:700;font-size:18px;box-shadow:inset 0 0 0 2px var(--gold2)}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -300,7 +302,7 @@ footer .wel2{font-size:20px}
     </div>
     <p class="day">Monday · Shubh Vivah</p>
     <div class="count" aria-live="polite"><div><b id="cd">--</b><span>days</span></div><div><b id="ch">--</b><span>hours</span></div><div><b id="cm">--</b><span>minutes</span></div></div>
-    <div class="acts"><a class="btn lt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pinky+weds+Harsh+%E2%80%93+Wedding+%26+Reception&amp;dates=20270201T133000Z/20270201T213000Z&amp;details=Blessings%2C+dinner+and+wedding+from+7+PM.+Shubh+Vivah+at+the+midnight+muhurat.&amp;location=Amar+Party+Plot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Add to Google Calendar</a></div>
+    <div class="acts"><a class="btn lt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Pinky+weds+Harsh+%E2%80%93+Wedding+%26+Reception&amp;dates=20270201T133000Z/20270201T213000Z&amp;details=Blessings%2C+dinner+and+wedding+from+7+PM.+Shubh+Vivah+at+the+midnight+muhurat.&amp;location=Akshar+Farm%2C+3M2Q%2BFX%2C+Nikol%2C+Ahmedabad%2C+Kathwada%2C+Gujarat+382430%2C+https%3A%2F%2Fmaps.app.goo.gl%2FndnECvgeyMirPGPd9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Add to Google Calendar</a></div>
   </div>
 </section>
 
@@ -325,11 +327,16 @@ footer .wel2{font-size:20px}
     <div class="venue rv">
       <h2 class="h2" style="font-size:clamp(34px,9vw,44px)">Blessings, dinner &amp; wedding venue</h2>
       <p class="lead">Ashirwad, Bhojan Samarambh evam Vivah Sthal</p>
-      <p class="vn script">Amar Party Plot</p>
+      <p class="vn script">Akshar Farm</p>
+      <p class="venue-address">3M2Q+FX, Nikol, Ahmedabad<br>Kathwada, Gujarat 382430</p>
       <svg class="flo" viewBox="0 0 220 22" aria-hidden="true"><use href="#flo"/></svg>
       <p style="font-size:21px;font-weight:700">Monday, 1 February 2027</p>
       <p style="font-size:20px;color:var(--mar)">From 7:00 PM onwards</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Amar+Party+Plot+Ahmedabad" target="_blank" rel="noopener">Find it on Google Maps</a>
+      <figure class="venue-qr">
+        <a href="https://maps.app.goo.gl/ndnECvgeyMirPGPd9" target="_blank" rel="noopener" aria-label="Open the location of Akshar Farm on Google Maps"><img src="assets/akshar-farm-qr.jpg" width="1076" height="1064" alt="Google Maps QR code for Akshar Farm" loading="lazy" decoding="async"></a>
+        <figcaption>Scan for the venue location</figcaption>
+      </figure>
+      <a class="btn" href="https://maps.app.goo.gl/ndnECvgeyMirPGPd9" target="_blank" rel="noopener">Find it on Google Maps</a>
       <svg class="diyas" viewBox="0 0 240 70" aria-hidden="true"><g transform="translate(50 56)"><use href="#diya"/></g><g transform="translate(120 56)"><use href="#diya"/></g><g transform="translate(190 56)"><use href="#diya"/></g></svg>
     </div>
   </div>
